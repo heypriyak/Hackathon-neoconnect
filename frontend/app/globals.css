@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 33% 97%;
+  --foreground: 201 63% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 201 63% 12%;
+  --border: 193 30% 85%;
+  --primary: 189 64% 33%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 194 25% 92%;
+  --muted-foreground: 196 22% 36%;
+  --accent: 31 80% 90%;
+  --accent-foreground: 201 63% 12%;
+  --radius: 0.75rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+  font-family: "Manrope", sans-serif;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(31, 122, 140, 0.18) 0, transparent 30%),
+    radial-gradient(circle at 90% 80%, rgba(244, 162, 97, 0.2) 0, transparent 35%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.fade-in {
+  animation: fadeIn 0.45s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
